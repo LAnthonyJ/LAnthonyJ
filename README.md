@@ -38,8 +38,8 @@ I used Sobel gradients and Dijkstra’s algorithm to trace an object as the curs
 
 ## 🔬 More projects
 
-- **[Intent-Aware Prompt Optimization Agent](https://github.com/LAnthonyJ/prompt-optimizer/tree/intent-evaluation/intent-evaluation)** · My experimental fork checks whether rewrites preserve user requirements. A frozen prompt pair corrected 17 answers and lost 5 across 1,319 GSM8K questions.
+- **[Intent-Aware Prompt Optimization Agent](https://github.com/LAnthonyJ/prompt-optimizer/tree/intent-evaluation/intent-evaluation)** · I built an agent that checks whether a rewrite preserves the user's requirements. With the rewritten prompt, DeepSeek Flash answered 1,254 of 1,319 GSM8K problems correctly (95.07%).
 - **[Language Model for Education](https://github.com/LAnthonyJ/language-model-for-education)** · I tested whether gains on a small holdout transferred to 13,680 public questions. [Why identical replies received different scores](https://github.com/LAnthonyJ/language-model-for-education/tree/main/docs/classroom)
 - **[High-Frequency Stock Factors](https://github.com/LAnthonyJ/hadoop-high-frequency-stock-factors)** · I computed 20 market factors in one Hadoop job. Runtime fell from over 100 seconds to 24 seconds in the [course benchmark](https://github.com/LAnthonyJ/hadoop-high-frequency-stock-factors#course-results).
-- **[Soccer Match Forecasting](https://github.com/LAnthonyJ/soccer-match-forecasting)** · I evaluated 4,257 forecasts and found a trade-off between correct picks and log loss in a [separate 193-match comparison](https://github.com/LAnthonyJ/soccer-match-forecasting/tree/master/docs/evaluation).
+- **[Soccer Match Forecasting](https://github.com/LAnthonyJ/soccer-match-forecasting)** · I backtested the model on 4,257 matches held out by date and compared it with an odds-based baseline on 193 tournament matches.
 - **[CartPole Reinforcement Learning](https://github.com/LAnthonyJ/AI_Intellgence_B_Project)** · I added [training loss alongside evaluation scores](https://github.com/TOGAWA-NAGASAKI/AI_Intellgence_B_Project/commit/959b80585514db05e79ac854873c558b4647e882) to our team's behavioral cloning experiment.
