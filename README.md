@@ -22,7 +22,7 @@ I proposed 21 texture measurements for our five-person team's screening model. T
 
 I built a bilingual data analysis assistant and fine-tuned Qwen3.5-0.8B to translate English questions into SQL. At a 512-token limit, the model solved **208 of 1,034 Spider questions**, up from 66 for raw Qwen. I also [investigated a drop in JOIN accuracy](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/evaluation/extension/JOIN.md) on a separate business test.
 
-[Try four examples](https://lanthonyj.github.io/datalens.html) · [Reproduce](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/MODEL_CARD.md#reproduce) · [Explore the experiments](https://github.com/LAnthonyJ/datalens-text-to-sql/tree/main/evaluation/extension)
+[Try four examples](https://lanthonyj.github.io/datalens.html) · [Reproduce](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/MODEL_CARD.md#reproduce) · [Better JOINs, lower overall accuracy](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/evaluation/extension/MIXED.md)
 
 ### [Intelligent Scissors](https://github.com/LAnthonyJ/intelligent-scissors-java)
 
