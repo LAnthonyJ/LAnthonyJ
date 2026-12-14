@@ -12,17 +12,17 @@ I build models that [screen rock photos for possible meteorites](https://github.
 
 <a href="https://github.com/LAnthonyJ/meteorite-classification-model"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/litholens-still.svg?v=296b15c2"><img src="./assets/litholens.svg?v=9154f34d" alt="Meteorite Classification Model. The team submitted test photo 000120 as a meteorite and 000070 as a non-meteorite." width="100%"></picture></a>
 
-I proposed 21 texture measurements for our five-person team's screening model. The final ensemble reached **0.86046 F1** on the private competition test. In a separate study, texture reduced false alarms but increased missed meteorites.
+I proposed 21 texture measurements for our five-person team's screening model. The final ensemble reached **0.86046 F1** on the private competition test. When I tuned for validation F1, texture reduced false alarms but increased misses. I also tested how many photos would need human review at a high recall target.
 
-[Compare all four models](https://github.com/LAnthonyJ/meteorite-classification-model/blob/master/study/README.md) · [Inspect the mistakes](https://github.com/LAnthonyJ/meteorite-classification-model#error-analysis) · [Competition results](https://github.com/LAnthonyJ/meteorite-classification-model#competition-results)
+[Screening results](https://github.com/LAnthonyJ/meteorite-classification-model/tree/master/study/screening) · [Reproduce](https://github.com/LAnthonyJ/meteorite-classification-model/blob/master/MODEL_CARD.md#reproduce-the-published-results) · [Compare all four models](https://github.com/LAnthonyJ/meteorite-classification-model/blob/master/study/README.md) · [Inspect the mistakes](https://github.com/LAnthonyJ/meteorite-classification-model#error-analysis) · [Competition results](https://github.com/LAnthonyJ/meteorite-classification-model#competition-results)
 
 ### [DataLens Text-to-SQL](https://github.com/LAnthonyJ/datalens-text-to-sql)
 
 <a href="https://github.com/LAnthonyJ/datalens-text-to-sql"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/datalens-still.svg?v=77d512d0"><img src="./assets/datalens.svg?v=86cfe1a4" width="100%" alt="How many mills were built in 2024? The model writes a SQLite query that counts two mills in the first test database."></picture></a>
 
-I fine-tuned Qwen3.5-0.8B so people can query a database in English. At a 512-token limit, the model solved **208 of 1,034 Spider questions**, up from 66 for raw Qwen. I also [investigated a drop in JOIN accuracy](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/evaluation/extension/JOIN.md) on a separate business test.
+I built a bilingual data analysis assistant and fine-tuned Qwen3.5-0.8B to translate English questions into SQL. At a 512-token limit, the model solved **208 of 1,034 Spider questions**, up from 66 for raw Qwen. I also [investigated a drop in JOIN accuracy](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/evaluation/extension/JOIN.md) on a separate business test.
 
-[Replay the example](https://github.com/LAnthonyJ/datalens-text-to-sql#a-question-a-query-and-a-result) · [Explore the experiments](https://github.com/LAnthonyJ/datalens-text-to-sql/tree/main/evaluation/extension)
+[Try four examples](https://lanthonyj.github.io/datalens.html) · [Reproduce](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/MODEL_CARD.md#reproduce) · [Explore the experiments](https://github.com/LAnthonyJ/datalens-text-to-sql/tree/main/evaluation/extension)
 
 ### [Intelligent Scissors](https://github.com/LAnthonyJ/intelligent-scissors-java)
 
