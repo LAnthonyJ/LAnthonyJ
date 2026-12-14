@@ -1,32 +1,45 @@
-<h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hello-anthony-still.svg?v=3e406b5a"><img src="./assets/hello-anthony.svg?v=299cab69" alt="Hi there! Anthony Zhang, data science student at SUSTech." width="100%"></picture></h1>
+<h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hello-anthony-still.svg?v=bacaae37"><img src="./assets/hello-anthony.svg?v=0931dc04" alt="Hi there! Anthony Zhang, data science student at SUSTech." width="100%"></picture></h1>
 
-<p align="center"><strong>Hangyuan Zhang</strong> · Data science undergraduate<br>Southern University of Science and Technology (SUSTech) · Expected June 2027</p>
-<p align="center"><a href="https://lanthonyj.github.io/Hangyuan-Zhang-CV.pdf">One-page CV (PDF)</a> · <a href="https://lanthonyj.github.io/">Portfolio</a> · <a href="#open-source-contributions">Open source contributions</a> · <a href="mailto:zhanghangyuan19@163.com">Email me</a></p>
+<p align="center"><strong>Hangyuan (Anthony) Zhang</strong> · Data Science at SUSTech · Class of 2027</p>
 
-## 🛠️ Selected projects
+I build models that [screen rock photos for possible meteorites](https://github.com/LAnthonyJ/meteorite-classification-model) and [turn business questions into SQL](https://github.com/LAnthonyJ/datalens-text-to-sql). I like digging into the cases where two models disagree.
 
-<h3><a href="https://github.com/LAnthonyJ/intelligent-scissors-java"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/intelligent-scissors-still.svg?v=abb467eb"><img src="./assets/intelligent-scissors.svg?v=11a0b895" alt="Intelligent Scissors — I connected clicks along image edges using shortest paths." width="100%"></picture></a></h3>
+<p align="center"><a href="https://lanthonyj.github.io/Hangyuan-Zhang-CV.pdf">CV</a> · <a href="https://lanthonyj.github.io/">Portfolio</a> · <a href="#open-source-contributions">Open source</a> · <a href="mailto:zhanghangyuan19@163.com">Email me</a></p>
 
-**Intelligent Scissors — Interactive Image Cutout in Java**
+## ⭐ Selected projects
 
-I used Sobel gradients to find strong edges and Dijkstra’s algorithm to connect the user’s clicks in a Java Swing editor. The leaf example shows how eight anchors become a transparent PNG. [Try the leaf sample](https://github.com/LAnthonyJ/intelligent-scissors-java#try-the-leaf-sample) · [Pathfinding code](https://github.com/LAnthonyJ/intelligent-scissors-java/blob/main/dsbb_project/src/PathFinder.java)
+### [Meteorite Classification Model](https://github.com/LAnthonyJ/meteorite-classification-model)
 
-<h3><a href="https://github.com/LAnthonyJ/meteorite-classification-model"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/litholens-still.svg?v=82a69dff"><img src="./assets/litholens.svg?v=02d9b7f7" alt="Meteorite Classification Model. The team submitted test photo 000120 as a meteorite and 000070 as a non-meteorite." width="100%"></picture></a></h3>
+<a href="https://github.com/LAnthonyJ/meteorite-classification-model"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/litholens-still.svg?v=296b15c2"><img src="./assets/litholens.svg?v=9154f34d" alt="Meteorite Classification Model. The team submitted test photo 000120 as a meteorite and 000070 as a non-meteorite." width="100%"></picture></a>
 
-I worked on modeling and evaluation in a five-person team. Our classifier combined image features with surface texture to distinguish meteorites from terrestrial rocks and reached **0.86046 F1** on the competition’s second-stage private test set. [See how the blend changed these two predictions](https://github.com/LAnthonyJ/meteorite-classification-model#which-images-did-the-blend-change) · [Competition results](https://github.com/LAnthonyJ/meteorite-classification-model#competition-results)
+I proposed 21 texture measurements for our five-person team's screening model. The final ensemble reached **0.86046 F1** on the private competition test. In a separate study, texture reduced false alarms but increased missed meteorites.
 
-## More projects
+[Compare all four models](https://github.com/LAnthonyJ/meteorite-classification-model/blob/master/study/README.md) · [Inspect the mistakes](https://github.com/LAnthonyJ/meteorite-classification-model#error-analysis) · [Competition results](https://github.com/LAnthonyJ/meteorite-classification-model#competition-results)
 
-- **[Language Model for Education](https://github.com/LAnthonyJ/language-model-for-education)** · I fine-tuned Qwen2.5-0.5B for educational questions and tested how preference training changed its answers. [Run the four-token example](https://github.com/LAnthonyJ/language-model-for-education#can-a-future-token-change-an-earlier-output) · [Training experiments](https://github.com/LAnthonyJ/language-model-for-education/blob/main/docs/hard-pairs-v3-results/README.md)
-- **[DataLens Text-to-SQL](https://github.com/LAnthonyJ/datalens-text-to-sql)** · I fine-tuned Qwen3.5-0.8B to turn English business questions into SQLite queries and checked the results by executing them. [Experiment results](https://github.com/LAnthonyJ/datalens-text-to-sql#checkpoint-comparison)
-- **[Soccer Match Forecasting](https://github.com/LAnthonyJ/soccer-match-forecasting)** · I compared football score predictions with the outcomes of 70 matches. [Backtest](https://github.com/LAnthonyJ/soccer-match-forecasting/blob/master/PROJECT_PROGRESS.md)
-- **[High-frequency stock factors with Hadoop](https://github.com/LAnthonyJ/hadoop-high-frequency-stock-factors)** · A Java MapReduce job computes 20 market-wide factors from five-level order books. In the course benchmark, single-pass aggregation cut runtime from over 100 seconds to 24 seconds. [Worked example](https://github.com/LAnthonyJ/hadoop-high-frequency-stock-factors#from-quotes-to-factors)
-- **[CartPole Reinforcement Learning](https://github.com/LAnthonyJ/AI_Intellgence_B_Project)** · In this course team project, I updated the behavioral cloning training script to track training loss alongside evaluation scores. [My changes](https://github.com/TOGAWA-NAGASAKI/AI_Intellgence_B_Project/commit/959b80585514db05e79ac854873c558b4647e882)
+### [DataLens Text-to-SQL](https://github.com/LAnthonyJ/datalens-text-to-sql)
+
+<a href="https://github.com/LAnthonyJ/datalens-text-to-sql"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/datalens-still.svg?v=77d512d0"><img src="./assets/datalens.svg?v=86cfe1a4" width="100%" alt="How many mills were built in 2024? The model writes a SQLite query that counts two mills in the first test database."></picture></a>
+
+I fine-tuned Qwen3.5-0.8B so people can query a database in English. At a 512-token limit, the model solved **208 of 1,034 Spider questions**, up from 66 for raw Qwen. I also [investigated a drop in JOIN accuracy](https://github.com/LAnthonyJ/datalens-text-to-sql/blob/main/evaluation/extension/JOIN.md) on a separate business test.
+
+[Replay the example](https://github.com/LAnthonyJ/datalens-text-to-sql#a-question-a-query-and-a-result) · [Explore the experiments](https://github.com/LAnthonyJ/datalens-text-to-sql/tree/main/evaluation/extension)
+
+### [Intelligent Scissors](https://github.com/LAnthonyJ/intelligent-scissors-java)
+
+<a href="https://github.com/LAnthonyJ/intelligent-scissors-java"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/intelligent-scissors-still.svg?v=5e52d7cc"><img src="./assets/intelligent-scissors.svg?v=1bd05b6d" alt="Intelligent Scissors — I connected clicks along image edges using shortest paths." width="100%"></picture></a>
+
+I used Sobel gradients and Dijkstra’s algorithm to trace an object as the cursor moves. Eight anchors are enough to cut out this leaf in my Java editor. [Try the leaf sample](https://github.com/LAnthonyJ/intelligent-scissors-java#try-the-leaf-sample) · [Read the pathfinder](https://github.com/LAnthonyJ/intelligent-scissors-java/blob/main/dsbb_project/src/PathFinder.java)
 
 ## Open source contributions
 
-<h3><a href="https://github.com/linshenkx/prompt-optimizer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/prompt-optimizer-still.svg?v=3d68048f"><img src="./assets/prompt-optimizer.svg?v=ffdd64b6" alt="Prompt Optimizer: rewrite a draft, test both prompts on the same input, and compare the answers." width="100%"></picture></a></h3>
+<a href="https://github.com/linshenkx/prompt-optimizer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/prompt-optimizer-still.svg?v=d7e146a5"><img src="./assets/prompt-optimizer.svg?v=af424858" alt="Prompt Optimizer: rewrite a draft, test both prompts on the same input, and compare the answers." width="100%"></picture></a>
 
-Prompt Optimizer lets you rewrite a prompt, run both versions on the same input, and compare the answers side by side. [Try the web app](https://prompt.always200.com) · [Walkthrough](https://docs.always200.com/en/user/quick-start/)
+**[Prompt Optimizer · Merged PR #379](https://github.com/linshenkx/prompt-optimizer/pull/379)** · I added token usage reporting for non-streaming chat completions and tested missing counts, zeros and cached input tokens. [Upstream project](https://github.com/linshenkx/prompt-optimizer)
 
-**My contribution.** I updated the shared parser for OpenAI-compatible APIs so developers can read token usage from non-streaming chat responses. I added tests for providers that omit counts, report zero tokens, or use a different field for cache hits. [Merged PR #379](https://github.com/linshenkx/prompt-optimizer/pull/379)
+## 🔬 More projects
+
+- **[Intent-Aware Prompt Optimization Agent](https://github.com/LAnthonyJ/prompt-optimizer/tree/intent-evaluation/intent-evaluation)** · My experimental fork checks whether rewrites preserve user requirements. A frozen prompt pair corrected 17 answers and lost 5 across 1,319 GSM8K questions.
+- **[Language Model for Education](https://github.com/LAnthonyJ/language-model-for-education)** · I tested whether gains on a small holdout transferred to 13,680 public questions. [Why identical replies received different scores](https://github.com/LAnthonyJ/language-model-for-education/tree/main/docs/classroom)
+- **[High-Frequency Stock Factors](https://github.com/LAnthonyJ/hadoop-high-frequency-stock-factors)** · I computed 20 market factors in one Hadoop job. Runtime fell from over 100 seconds to 24 seconds in the [course benchmark](https://github.com/LAnthonyJ/hadoop-high-frequency-stock-factors#course-results).
+- **[Soccer Match Forecasting](https://github.com/LAnthonyJ/soccer-match-forecasting)** · I evaluated 4,257 forecasts and found a trade-off between correct picks and log loss in a [separate 193-match comparison](https://github.com/LAnthonyJ/soccer-match-forecasting/tree/master/docs/evaluation).
+- **[CartPole Reinforcement Learning](https://github.com/LAnthonyJ/AI_Intellgence_B_Project)** · I added [training loss alongside evaluation scores](https://github.com/TOGAWA-NAGASAKI/AI_Intellgence_B_Project/commit/959b80585514db05e79ac854873c558b4647e882) to our team's behavioral cloning experiment.

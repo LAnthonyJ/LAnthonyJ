@@ -2,8 +2,8 @@
   <title id="meteorite-title">Meteorite Classification Model</title>
   <desc id="meteorite-description">Two real competition test photos. After the ensemble blend, specimen 000120 moved from rank 87 to 84 and was submitted as a meteorite. Specimen 000070 moved from 86 to 88 and was submitted as a non-meteorite. The whole submission scored 0.86046 F1 on the Stage 2 private test set.</desc>
   <style>
-    .display { font:normal 45px Georgia,'Times New Roman',serif; fill:#fff4e2 }
-    .metric { font:bold 34px Georgia,'Times New Roman',serif; fill:#fff4e2 }
+    .display { font-weight:400;font-size:45px;font-family:Georgia,'Times New Roman',serif; fill:#fff4e2 }
+    .metric { font-weight:700;font-size:34px;font-family:Georgia,'Times New Roman',serif; fill:#fff4e2 }
     .eyebrow,.metric-note,.code,.rank,.decision,.pending,.rule { font-family:'Segoe UI',Arial,sans-serif }
     .eyebrow { font-size:15px; font-weight:700; letter-spacing:1.6px; fill:#f0c89f }
     .metric-note { font-size:16px; fill:#f2d9cb }
